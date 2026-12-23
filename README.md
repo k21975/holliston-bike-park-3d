@@ -9,3 +9,6 @@ are not in those drawings, including the split tabletops, the first bend and the
 triple rollers. Curves between the printed
 elevations, the surrounding woods and the planting positions are interpreted, and
 the built park will differ. Not for construction use.
+
+Use the version menu to see how the design changed and compare any version with the
+one before it.
